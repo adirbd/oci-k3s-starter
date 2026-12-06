@@ -37,7 +37,7 @@ spec:
                 image:
                   repository: docker.io/cloudflare/cloudflared
                   # renovate: datasource=docker depName=docker.io/cloudflare/cloudflared
-                  tag: 2026.11.2
+                  tag: 2028-735442ba3f83-arm64
                 args:
                   - tunnel
                   - --no-autoupdate
