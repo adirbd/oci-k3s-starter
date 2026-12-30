@@ -40,7 +40,7 @@ terraform {
       # would break you eventually, and it would break you on a day you were doing
       # something else. Moving the pin is therefore a deliberate step, not a drift:
       # 9.0.0's only removal is distributed_database, which this repo does not use.
-      version = "~> 9.0"
+      version = "~> 10.0"
     }
     random = {
       source  = "hashicorp/random"
